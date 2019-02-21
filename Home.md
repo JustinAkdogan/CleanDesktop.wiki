@@ -1,2 +1,2 @@
 # Main Window
-![](https://i.imgur.com/xpPkoZu.jpg)
+![](https://i.imgur.com/OjzO08r.png)
